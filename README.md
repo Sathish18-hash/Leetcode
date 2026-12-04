@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Sathish18-hash/Leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Sathish18-hash/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Sathish18-hash/Leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Sathish18-hash/Leetcode/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/Sathish18-hash/Leetcode/tree/master/0342-power-of-four) |
 ## String
 |  |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Sathish18-hash/Leetcode/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Sathish18-hash/Leetcode/tree/master/0258-add-digits) |
 ## Primality Test
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Sathish18-hash/Leetcode/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sathish18-hash/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Heap (Priority Queue)
 |  |
