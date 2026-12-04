@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sathish18-hash/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Sathish18-hash/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Sathish18-hash/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Sathish18-hash/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Sathish18-hash/Leetcode/tree/master/0035-search-insert-position) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Sathish18-hash/Leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Sathish18-hash/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sathish18-hash/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Sathish18-hash/Leetcode/tree/master/0022-generate-parentheses) |
 | [0097-interleaving-string](https://github.com/Sathish18-hash/Leetcode/tree/master/0097-interleaving-string) |
@@ -345,4 +347,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sathish18-hash/Leetcode/tree/master/0075-sort-colors) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Sathish18-hash/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
