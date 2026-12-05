@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Sathish18-hash/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/Sathish18-hash/Leetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sathish18-hash/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1550-three-consecutive-odds](https://github.com/Sathish18-hash/Leetcode/tree/master/1550-three-consecutive-odds) |
 | [1901-find-a-peak-element-ii](https://github.com/Sathish18-hash/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Sathish18-hash/Leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Hash Table
