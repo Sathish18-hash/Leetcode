@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Sathish18-hash/Leetcode/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sathish18-hash/Leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/Sathish18-hash/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/Sathish18-hash/Leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Sathish18-hash/Leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Sathish18-hash/Leetcode/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/Sathish18-hash/Leetcode/tree/master/0342-power-of-four) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/Sathish18-hash/Leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## String
 |  |
 | ------- |
